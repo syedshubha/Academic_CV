@@ -61,7 +61,7 @@
 
 %---------- Summary ----------
 \section{Summary}
-Ph.D. student in Computer Science working on \textbf{quantum hardware security} and \textbf{quantum communication}. Builds tools to simulate and verify superconducting processors at the pulse and circuit levels. First author of one ACM QSec 2025 paper, two IEEE QCE 2025 papers, and an accepted \textbf{IEEE HOST 2027} paper. Four journal articles (\cvlink{https://syedshubha.com/publications/}{full list}). \textbf{Quantum Rising Star Award} (Rice University, 2026). Seeking a \textbf{Summer 2027 research internship} in superconducting quantum hardware, pulse control, or quantum systems security.
+Ph.D. student in Computer Science working on \textbf{quantum hardware security} and \textbf{quantum communication}. Built \cvlink{https://github.com/syedshubha/EmulateQPU-4Q}{\textbf{EmulateQPU-4Q}}, a four-transmon, three-coupler simulator that runs from chip layout and EM extraction to pulse dynamics, checked in CI against scqubits and QuTiP to numerical precision. Seeking a \textbf{Summer 2027 research internship} in superconducting quantum hardware, pulse control, or quantum systems security.
 
 %---------- Education ----------
 \section{Education}
@@ -81,7 +81,7 @@ Ph.D. student in Computer Science working on \textbf{quantum hardware security} 
 \vspace{-2pt}
 \begin{itemize}
   \item Built a pulse-to-circuit pipeline (process tomography, Kraus-gauge fitting) that traced crosstalk on shared superconducting hardware to an asymmetric driver--catalyst mechanism. Showed that attacker-first scheduling drops a quantum neural network's accuracy to 0.5 (chance); proposed a canary-plus-reset defense (\cvlink{https://doi.org/10.1109/QCE65121.2025.10300}{IEEE QCE '25}, \cvlink{https://doi.org/10.1145/3733825.3765282}{ACM QSec '25}).
-  \item Designed a crosstalk detector using Pauli-transfer-matrix blocks that vanish exactly under local calibration drift. With classical shadows it detects couplings down to $\lambda \approx 0.13$ at a 5\% false-positive rate (\cvlink{https://arxiv.org/pdf/2609.40283}{IEEE HOST '27}).
+  \item Designed a crosstalk detector using Pauli-transfer-matrix blocks that vanish exactly under local calibration drift. In simulation, its classical-shadow version reached $\lambda \approx 0.13$ with 16,384 randomized settings at a 5\% false-positive target (\cvlink{https://arxiv.org/pdf/2609.40283}{IEEE HOST '27}).
   \item Designed an adaptive purification protocol for superdense coding (\cvlink{https://doi.org/10.1109/QCE65121.2025.10350}{IEEE QCE '25}), and studied how different noise signatures alter non-classical correlations and available resources that fidelity alone can miss.
   \item Led a study of teleportation over partially entangled multiqubit channels as corresponding author (\cvlink{https://doi.org/10.1116/5.0284072}{\textit{AVS Quantum Science}}).
   \item Wrote the aims and methods for a funded NSF proposal (\$194,596) on adaptive entanglement purification for superdense coding. Conduct research under this grant and a Louisiana Board of Regents hardware security award (\$73,926).
@@ -98,9 +98,9 @@ Ph.D. student in Computer Science working on \textbf{quantum hardware security} 
 %---------- Projects ----------
 \section{Projects}
 \begin{itemize}
-  \item \textbf{Superconducting Qubit Simulation and Hardware Modeling} (\cvlink{https://github.com/syedshubha/EmulateQPU-4Q}{GitHub}). Built a simulator for four transmons and three tunable couplers. Designed shared and dedicated readout layouts and used Gmsh and Palace to study capacitance and charging energy under mesh refinement. Fixed a solver error that skipped narrow sampled pulses. Added Slurm job-array runs with killed-worker recovery, validated against serial execution. GitHub Actions CI checks spectra against scqubits and pulse dynamics against QuTiP.
+  \item \textbf{EmulateQPU-4Q: Superconducting Qubit Simulation and Hardware Modeling} (\cvlink{https://github.com/syedshubha/EmulateQPU-4Q}{GitHub}). Designed shared and dedicated readout layouts and used Gmsh and Palace to study capacitance and charging energy under mesh refinement. Fixed a solver error that skipped narrow sampled pulses. Added Slurm job-array runs with killed-worker recovery, validated against serial execution.
   \item \textbf{\cvlink{https://syedshubha.com/transmon/}{Transmon Pulse Lab}} (\cvlink{https://github.com/syedshubha/w-state-qiskit-pulse}{W-state notebook}). Built a browser lab with a three-transmon circuit editor, $T_1$/$T_2$ and anharmonicity controls, per-gate microwave schedules, and multilevel QuTiP leakage simulation on IQM Pulse waveforms, extending an \texttt{ibm\_sherbrooke} W-state study.
-  \item \textbf{\cvlink{https://syedshubha.com/qsvt/}{Interactive QSVT Laboratory}}. Built a browser lab where users enter a matrix, inspect its unitary block encoding, and apply a chosen polynomial to its singular values, with live checks of unitarity and SVD orthogonality.
+  \item \textbf{\cvlink{https://syedshubha.com/qsvt/}{Interactive QSVT Laboratory}}. Built a browser lab that block-encodes small real matrices (up to $3\times3$), fits scalar QSP phases, and computes the target singular-value transformation from the SVD, with live checks of unitarity and SVD orthogonality.
   \item \textbf{Neural Shadows} (\cvlink{https://github.com/syedshubha/ShadowTomography}{GitHub}). Classified Werner-state entanglement from 25 classical-shadow snapshots per state; benchmarked four classifiers over 100 Monte Carlo trials (mean F1 0.80--0.82).
 \end{itemize}
 
